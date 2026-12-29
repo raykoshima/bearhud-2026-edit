@@ -66,7 +66,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"tabPosition"		"0"
-		"bgcolor_override"	"0 0 0 100"
+		"bgcolor_override"	"0 0 0 210"
 	}
 	"BG"
 	{
@@ -274,7 +274,7 @@
 			"visible"		"0"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"235 226 202 100"
+			"bgcolor_override"	"235 226 202 140"
 			"PaintBackgroundType"	"0"
 		}
 		
@@ -292,7 +292,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"GeneralShadow"
+			"bgcolor_override"	"30 30 30 245"
 		}
 		
 		"InactiveTabPanel2"
@@ -309,7 +309,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"GeneralShadow"
+			"bgcolor_override"	"30 30 30 245"
 			"PaintBackgroundType"	"0"
 		}
 		
@@ -327,7 +327,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"GeneralShadow"
+			"bgcolor_override"	"30 30 30 245"
 			"PaintBackgroundType"	"0"
 		}
 		
@@ -345,7 +345,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"GeneralShadow"
+			"bgcolor_override"	"30 30 30 245"
 			"PaintBackgroundType"	"0"
 		}
 		
@@ -363,7 +363,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"GeneralShadow"
+			"bgcolor_override"	"30 30 30 245"
 			"PaintBackgroundType"	"0"
 		}
 		
@@ -381,7 +381,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			"tabPosition"		"0"
-			"bgcolor_override"	"GeneralShadow"
+			"bgcolor_override"	"30 30 30 245"
 			"PaintBackgroundType"	"0"
 		}
 		
@@ -487,7 +487,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			
-			"bgcolor_override"	"235 226 202 100"
+			"bgcolor_override"	"40 40 40 235"
 		}
 		
 		"UpgradeItemsDescriptionLabel"
@@ -525,7 +525,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			
-			"bgcolor_override"	"235 226 202 100"
+			"bgcolor_override"	"40 40 40 235"
 		}
 		
 		"UpgradeItemsHeaderBG"
@@ -542,7 +542,7 @@
 			"visible"		"1"
 			"enabled"		"1"
 			
-			"bgcolor_override"	"235 226 202 160"
+			"bgcolor_override"	"60 60 60 250"
 		}
 		
 		"UpgradeItemsLabel"
