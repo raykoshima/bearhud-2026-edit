@@ -359,7 +359,11 @@
 
 		if_mvm
 		{
-			"visible"		"0"
+			"xpos"		"25"
+			"ypos"		"392"
+			"zpos"		"20"
+			"wide"		"265"
+			"visible"	"1"
 		}
 	}
 	"ServerTimeLeft"
