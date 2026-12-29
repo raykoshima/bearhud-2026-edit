@@ -242,6 +242,20 @@
 		"tall"						"480"
 	}
 	
+	"CurrencyStatusPanel"
+	{
+		"ControlName"		"CCurrencyStatusPanel"
+		"fieldName"			"CurrencyStatusPanel"
+		"xpos"				"c-330"
+		"ypos"				"r52"
+		"zpos"				"5"
+		"wide"				"160"
+		"tall"				"45"
+		"visible"			"0"
+		"enabled"			"1"
+		"PaintBackgroundType"	"2"
+	}
+
 	HudDeathNotice
 	{
 		"fieldName"					"HudDeathNotice"
