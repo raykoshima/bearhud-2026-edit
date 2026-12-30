@@ -15,6 +15,7 @@ The first commit holds the original files, unmodified. Each change after it is o
 | `resource/clientscheme.res` | `HudFontMediumSecondary` size reduced from 24 to 10 |
 | `resource/ui/hudcurrencyaccount.res` | MvM cash label repositioned, widened, and right-aligned |
 | `resource/ui/huditemeffectmeter_powerupbottle.res` | MvM canteen meter moved and resized |
+| `resource/ui/hudmediccharge.res` | Vaccinator: resistance icon drawn on top, stale percentage shadow removed so only the charge count shows |
 | `resource/ui/hudupgradepanel.res` | MvM upgrade panel backgrounds made darker and more opaque |
 | `resource/ui/mvmscoreboard.res` | MvM scoreboard layout adjusted |
 | `resource/ui/scoreboard.res` | Server name shown on the MvM scoreboard |

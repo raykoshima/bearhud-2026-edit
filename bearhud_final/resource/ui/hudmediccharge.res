@@ -114,7 +114,7 @@
 		"tall"						"65"
 		"autoResize"				"1"
 		"pinCorner"					"2"
-		"visible"					"1" // "1" to enable proper Ubercharge label shadow (not Vaccinator compatible)
+		"visible"					"0" // "1" to enable proper Ubercharge label shadow (not Vaccinator compatible)
 		"enabled"					"1"
 		"tabPosition"				"0"
 		"labelText"					"#TF_UberchargeMinHUD"
@@ -163,6 +163,8 @@
 		"fieldName"					"ResistIconAnchor"
 		"xpos"						"c100"
 		"ypos"						"c125"
+		"zpos"						"0"
+		"paintbackground"			"0"
 		"wide"						"30"
 		"tall"						"30"
 		"visible"					"1"
@@ -175,6 +177,7 @@
 		"fieldName"					"ResistIcon"
 		"xpos"						"0"
 		"ypos"						"0"
+		"zpos"						"5"
 		"wide"						"30"
 		"tall"						"30"
 		"visible"					"1"
